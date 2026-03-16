@@ -11,7 +11,7 @@ These programs help beginners understand how to work with **1D arrays and 2D arr
 
 ### Q1 – Find Negative Elements in an Array
 
-q1 link: https://onlinegdb.com/GRN_zfCaT2
+q1 link : https://onlinegdb.com/GRN_zfCaT2
 
 This program:
 
